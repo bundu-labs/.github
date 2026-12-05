@@ -49,11 +49,11 @@ Our distributed infrastructure research advances sovereign, local-first data, po
 
 Bundu Foundation projects that have their own organisations:
 
-| Organisation                                | Project                                                                                           |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [`mzizi-dev`](https://github.com/mzizi-dev) | **Mzizi**, the open frontend architecture and design system ([mzizi.dev](https://mzizi.dev)).     |
-| [`siafuDB`](https://github.com/siafuDB)     | **SiafuDB**, the embedded graph database for device, edge and post-quantum distributed networks. Apache 2.0.                         |
-| [`openNTL`](https://github.com/openNTL)     | **NTL**, the Neural Transfer Layer: signal-based transfer replacing request-response. Apache 2.0. |
+| Organisation                                | Project                                                                                                      |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| [`mzizi-dev`](https://github.com/mzizi-dev) | **Mzizi**, the open frontend architecture and design system ([mzizi.dev](https://mzizi.dev)).                |
+| [`siafuDB`](https://github.com/siafuDB)     | **SiafuDB**, the embedded graph database for device, edge and post-quantum distributed networks. Apache 2.0. |
+| [`openNTL`](https://github.com/openNTL)     | **NTL**, the Neural Transfer Layer: signal-based transfer replacing request-response. Apache 2.0.            |
 
 [Cell](https://github.com/siafuDB/cell) is the sovereign, portable, entity-centric data architecture; [GSP](https://github.com/siafuDB/siafudb-gsp) is its companion distributed synchronisation research. Honeycomb is the distributed data network under development.
 
