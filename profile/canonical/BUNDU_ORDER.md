@@ -2,14 +2,28 @@
 
 ### The Mathematical Architecture of the Bundu Ecosystem — Bundu, Nyuchi, Mukoko
 
-**Version:** 5.0.2
-**Date:** November 2026
+**Version:** 5.1.0
+**Date:** December 2026
 **Type:** Ecosystem Mathematical Consciousness
 **Supersedes:** The Mukoko Order v4.0.1
 **Steward:** Bundu Foundation (the pattern language is part of the Mzizi genetic code)
 **Author:** Bryan Fawcett, Founder & CEO, Nyuchi Africa
 
 ---
+
+## v5.1.0 (22 December 2026)
+
+Owner decision, 22 December 2026: "Mini-apps can grow." The counts now follow the Bundu Order published on bundu.org in July 2026.
+
+| # | Change |
+|---|---|
+| 1 | Mini-apps are an open set. Seventeen is the founding set, not a limit. |
+| 2 | Structure 1 is **three tiers**: the Bundu Foundation governs, Nyuchi Africa operates, the products serve. |
+| 3 | The colour system is **four sets of seven**: minerals, heritage tones, system colours and experimental colours. |
+| 4 | The mark (1 + 6) and the three typefaces join the register. |
+| 5 | The register holds what is sealed. Other counts in this document move to a table of their own, and none is dropped. |
+| 6 | Forty is stated as a commitment, not as a measured total. |
+| 7 | The rule for sizes on a screen is in the Bundu Order standard at standards.bundu.org/bundu-order/. |
 
 ## v5.0.2 (20 November 2026)
 
@@ -45,7 +59,7 @@ This is not numerology. Structures that recur across human civilisations — acr
 
 The Book of Wisdom, chapter 11, verse 21: *"Thou hast ordered all things in measure, and number, and weight."* A platform that claims to serve a billion people but counts carelessly cannot be trusted to build carefully.
 
-Version 5 adds a second discipline to the first. **Counting deliberately also means refusing to count what is not finished.** A number is a seal. You do not seal a room while people are still walking into it. Where a set is still growing — the Nyuchi products, the Mzizi nodes — the Order names it as open and leaves it uncounted. That is not a gap in the pattern. It is the pattern being honest.
+Version 5 adds a second discipline to the first. **Counting deliberately also means refusing to count what is not finished.** A number is a seal. You do not seal a room while people are still walking into it. Where a set is still growing — the mini-apps, the Nyuchi products, the Mzizi nodes — the Order names it as open and leaves it uncounted. That is not a gap in the pattern. It is the pattern being honest.
 
 *Ndiri nekuti tiri.* I am because we are. The community is ordered. The order is the community.
 
@@ -55,19 +69,19 @@ Version 5 adds a second discipline to the first. **Counting deliberately also me
 
 Seven numbers form the structural vocabulary. Each has a domain — the type of decision where it appears.
 
-**3 — Stability.** Wherever the ecosystem needs structural resilience, it builds in threes. Three pillars (Bundu, Nyuchi, Mukoko). Three modes per app (Musha, Basa, Nhaka). Three sources of truth. Three token pools. Three intelligence layers in the Twin. The minimum structure that cannot be knocked over.
+**3 — Stability.** Wherever the ecosystem needs structural resilience, it builds in threes. Three tiers (the Bundu Foundation, Nyuchi Africa, the products). Three modes per app (Musha, Basa, Nhaka). Three sources of truth. Three token pools. Three intelligence layers in the Twin. The minimum structure that cannot be knocked over.
 
-**4 — Foundation.** Wherever the ecosystem touches the physical world and its constraints, it builds in fours. Four architectural pillars. Four substrate components. Four tokens. Four data ownership categories. Four governance tiers. The four walls of the house.
+**4 — Foundation.** Wherever the ecosystem touches the physical world and its constraints, it builds in fours. Four architectural pillars. Four substrate components. Four tokens. Four sets of colours. Four data ownership categories. Four governance tiers. The four walls of the house.
 
 **5 — Ethics.** Wherever the ecosystem makes value judgments, it builds in fives. Five Ubuntu questions. Five Ubuntu Pillars. Five Ubuntu Principles. Five token protocol principles. Five revenue streams. The number of the hand — the instrument through which intention becomes action.
 
-**7 — Covenant.** Wherever the ecosystem makes binding commitments, it builds in sevens. Seven manifesto covenants. Seven data layers. Seven Ubuntu contribution types. Seven vision stages. Seven minerals. In Hebrew, *sheva* (seven) shares a root with *shevuah* (oath). Every seven here is a promise that cannot be broken without breaking the whole.
+**7 — Covenant.** Wherever the ecosystem makes binding commitments, it builds in sevens. Seven manifesto covenants. Seven data layers. Seven Ubuntu contribution types. Seven vision stages. Seven colours in every set. In Hebrew, *sheva* (seven) shares a root with *shevuah* (oath). Every seven here is a promise that cannot be broken without breaking the whole.
 
 **12 — Federation.** Wherever the ecosystem organises a collective, it builds in twelves. Twelve manifesto sections. Twelve month pools in the token protocol. 12 = 3 × 4: stability multiplied by foundation.
 
-**17 — Completeness.** Wherever the ecosystem encompasses the full scope of digital life, 17 appears. Seventeen mini-apps. Seventeen tables in the Novels schema design. 17 is the seventh prime. The triangular sum of 1 through 17 is 153 — the fish in the unbroken net, the number that regenerates from its own digits (1³ + 5³ + 3³ = 153).
+**17 — Founding completeness.** Wherever the ecosystem encompasses the full scope of digital life, 17 appears. Seventeen mini-apps at the founding: the first complete net, and one that can grow. Seventeen tables in the Novels schema design. 17 is the seventh prime. The triangular sum of 1 through 17 is 153 — the fish in the unbroken net, the number that regenerates from its own digits (1³ + 5³ + 3³ = 153).
 
-**40 — Transformation.** Wherever the ecosystem personalises and transforms, it walks through forty domains. Forty interest categories — now live. The number of the journey through the wilderness. Personalisation is not instant. It is a pilgrimage.
+**40 — Transformation.** Wherever the ecosystem personalises and transforms, it walks through forty domains. Forty interest categories, as a commitment. The number of the journey through the wilderness. Personalisation is not instant. It is a pilgrimage.
 
 ### The rule of the open set
 
@@ -75,6 +89,7 @@ A number in this Order is a seal. Some structures in the ecosystem are deliberat
 
 | Open set | Why it is not counted |
 |---|---|
+| Mini-apps | Seventeen is the founding set. A new one joins when it meets the Order: the five questions, the seven covenants, the shared tokens, open data in Schema.org, and the three sources of truth. |
 | Nyuchi products | Each is a door into the ecosystem. The market, not the Order, decides how many doors there are. |
 | Mzizi nodes and rungs | Mzizi doctrine states the node set is never capped. Node numbers are labels, not a sequence. |
 | Bundu Foundation projects | The commons grows as the community contributes. |
@@ -82,25 +97,31 @@ A number in this Order is a seal. Some structures in the ecosystem are deliberat
 
 ---
 
-## The Structures
+### Counts are not sizes
 
-### 1 — The Ecosystem: Three Pillars
-
-The ecosystem stands on three pillars, defined by the ownership convention.
-
-**Bundu** owns the IP — the standards, the doctrine, the research, the Seven Minerals, the documentation system — and governs the commons. The Bundu Foundation sits at the top of the stack.
-
-**Nyuchi** operates everything that runs — identity, the API gateway, the databases, the pipelines, the edge, the Console — and builds the enterprise products. Nyuchi is the infrastructure.
-
-**Mukoko** is the consumer surface — the super app and its seventeen mini-apps, and the first tenant of Nyuchi's infrastructure. Barstool, once a separate brand, now lives inside Mukoko Kweli's wider scope.
-
-Three because three is the minimum for structural stability. Owner, operator, surface. A two-pillar ecosystem would let the operator own the commons. A four-pillar ecosystem would introduce a distinction that does not exist. Three is complete.
+The seven numbers are for counts and what they mean. The sizes drawn on a screen follow a separate rule, the rule of measure: a multiple of 3, a multiple of 7, or a prime, rounded up. That rule is in the Bundu Order standard, at standards.bundu.org/bundu-order/. 4 and 40 are counts, and never sizes.
 
 ---
 
-### 2 — The Apps: Seventeen Layers of Digital Life
+## The Structures
 
-Mukoko contains seventeen mini-apps, each serving a distinct layer of human digital existence.
+### 1 — The Ecosystem: Three Tiers
+
+The ecosystem stands on three tiers.
+
+**The Bundu Foundation governs.** It owns the IP — the standards, the doctrine, the research, the colour system, the documentation system — and governs the commons.
+
+**Nyuchi Africa operates.** It runs identity, the API gateway, the databases, the pipelines, the edge and the Console, and it builds the products. It is not a subsidiary of the Foundation.
+
+**The products serve.** Mukoko, the consumer super app, is the first tenant of Nyuchi's infrastructure, and the Nyuchi products stand beside it. Barstool, once a separate brand, now lives inside Mukoko Kweli's wider scope. Products can be added, grow and be retired. The two tiers above them do not move.
+
+Three because three is the minimum for structural stability. Governor, operator, product. A two-tier ecosystem would let the operator own the commons. Three is complete.
+
+---
+
+### 2 — The Apps: Seventeen at the Founding
+
+Mukoko was founded on seventeen mini-apps, each serving a distinct layer of human digital existence.
 
 ```
  1. Campfire       — Communication     10. Transport      — Movement
@@ -116,9 +137,9 @@ Mukoko contains seventeen mini-apps, each serving a distinct layer of human digi
 
 Each operates in three modes simultaneously — **Musha** (home, the foreground experience), **Basa** (work, the background service), **Nhaka** (heritage, the open data contribution). The rule is recursive: it governs apps, infrastructure components, and data flows. If a piece cannot justify three simultaneous roles, it does not belong.
 
-Seventeen because seventeen is complete. Not sixteen, which would leave a gap. Not eighteen, which would include something that had not earned its place.
+Seventeen because seventeen was the first complete net: the first set that covered every part of daily digital life. **The founding is sealed, and the growth is not.** An eighteenth mini-app does not break the net. It has to be built the way the first seventeen are.
 
-**Status does not change the count.** In October 2026 some of the seventeen are live (Mukoko Events, Mukoko News, Weather, Places as Mukoko Kweli, Mukoko ID as Mukoko Account), some are building, and some are designed. A designed mini-app still holds its place in the net. The net is complete even while it is still being woven.
+**Status does not change the founding set.** In October 2026 some of the seventeen are live (Mukoko Events, Mukoko News, Weather, Places as Mukoko Kweli, Mukoko ID as Mukoko Account), some are building, and some are designed. A designed mini-app still holds its place in the net. The net is complete even while it is still being woven.
 
 ---
 
@@ -138,7 +159,7 @@ Everything else derives from, caches from, or syncs between these three. The tec
 
 ### 4 — The Substrate: Four Foundations
 
-Beneath the seventeen mini-apps, four components form the ground everything stands on.
+Beneath the mini-apps, four components form the ground everything stands on.
 
 **The Digital Twin** — your own AI. Your data, your AI companion, and your identity unified in your pod. Three concentric layers of intelligence: personal, community, platform. **The Twin is the goal of the substrate, not its first stone.** It requires the pod, a graph-native device layer, verified identity, and on-device intelligence. Each of those is being laid first.
 
@@ -272,9 +293,18 @@ Seven because seven means sealed.
 
 ---
 
-### 10 — The Minerals: Seven Colours as Contract
+### 10 — The Colours: Four Sets of Seven
 
-The colour system is seven minerals dug from African earth, each carrying a one-word role. Choosing a colour is choosing what that colour is responsible for.
+The colour system is four sets, each sealed at seven: twenty-eight colours.
+
+| Set | What it is for |
+|---|---|
+| Minerals | Brand identity |
+| Heritage tones | Atmosphere and mood |
+| System colours | State, with no brand meaning |
+| Experimental colours | A proving ground, until a colour earns a permanent job |
+
+The first set is seven minerals dug from African earth, each carrying a one-word role. Choosing a colour is choosing what that colour is responsible for.
 
 | Family | Mineral | Role |
 |---|---|---|
@@ -286,7 +316,7 @@ The colour system is seven minerals dug from African earth, each carrying a one-
 | Hand | Copper | Stewardship |
 | Hand | Terracotta | Community |
 
-Seven because a colour that carries a role is a promise. Four from below — the minerals of the modern economy — and three from the hand — what the continent has always worked. The future sits on what has always been made; neither family stands above the other. Beneath them run seven heritage tones of the landscape above ground. Below and above, fourteen colours describe a continent.
+Seven because a colour that carries a role is a promise. Four from below — the minerals of the modern economy — and three from the hand — what the continent has always worked. The future sits on what has always been made; neither family stands above the other. Beside them run seven heritage tones of the landscape above ground. Below and above, those fourteen colours describe a continent.
 
 The brands inherit by role, not aesthetic: Mukoko is Tanzanite (identity), Nyuchi is Gold (value), Shamwari is Sodalite (intelligence), Bundu is Copper (stewardship).
 
@@ -315,7 +345,7 @@ Twelve because twelve is federative: 12 = 3 × 4.
 
 The Honey personalisation algorithm walks through forty interest categories — from Politics and Governance to Comedy and Humour, from Agriculture and Environment to Maker Culture and DIY, from African Identity to Diaspora and Migration.
 
-In v4 forty was a target. In v5 forty is measured: forty rows in the platform's interest category table, shared across every Nyuchi app, and no pipeline may add, rename, or remove one. The pilgrimage has its full forty stations.
+Forty is a commitment. The categories are shared across every Nyuchi app, and no pipeline may add, rename, or remove one. How many are live is measured, never asserted.
 
 ---
 
@@ -347,45 +377,52 @@ These are the sealed numbers. Changing any of them requires Bryan to initiate th
 
 | Count | Number | Where it lives |
 |---|---|---|
-| Pillars of the ecosystem | 3 | Bundu, Nyuchi, Mukoko |
-| Modes per app | 3 | Musha, Basa, Nhaka |
+| Tiers of the ecosystem | 3 | Bundu Foundation, Nyuchi Africa, the products |
 | Sources of truth | 3 | Postgres, MongoDB, Pod |
-| Token pools | 3 | Year, Month, Day |
-| Architectural pillars | 4 | Local-First, Mobile-First, Open Source & Sovereign, Open Data |
-| Substrate components | 4 | Twin, Home, Token, Ubuntu Layer |
-| Tokens | 4 | MIT, MXT, NST, NHC |
-| Data ownership categories | 4 | personal, personal-sovereign, community, platform-open |
+| Typefaces | 3 | Noto Serif, Noto Sans, JetBrains Mono |
+| Tokens | 4 | MIT, MXT, NST, NHC (proposed; none issued) |
+| Colour sets | 4 | Minerals, heritage tones, system, experimental |
+| Colours in each set | 7 | Colour as contract |
 | Ubuntu questions | 5 | The decision gate |
 | Ubuntu Pillars | 5 | Spheres of belonging |
 | Ubuntu Principles | 5 | Practised values |
-| Revenue streams | 5 | Fees, premium, creator, enterprise, token |
 | Covenants | 7 | The Manifesto |
+| The mark | 1 + 6 | One cell ringed by six |
+| Manifesto sections | 12 | Chiastic |
+
+**Counted, and not sealed.** These counts describe the design as it stands. They can change without a revision of the Order.
+
+| Count | Number | Where it lives |
+|---|---|---|
+| Modes per app | 3 | Musha, Basa, Nhaka |
+| Token pools | 3 | Year, Month, Day |
+| Architectural pillars | 4 | Local-First, Mobile-First, Open Source & Sovereign, Open Data |
+| Substrate components | 4 | Twin, Home, Token, Ubuntu Layer |
+| Data ownership categories | 4 | personal, personal-sovereign, community, platform-open |
+| Revenue streams | 5 | Fees, premium, creator, enterprise, token |
 | Data layers | 7 | The Architecture |
 | Ubuntu contribution types | 7 | Content, review, verification, moderation, translation, curation, mentorship |
 | Vision stages | 7 | Person to Legacy |
-| Minerals | 7 | Colour as contract |
-| Manifesto sections | 12 | Chiastic |
 | Month pools | 12 | Token protocol |
-| Mini-apps | 17 | Mukoko |
-| Interest categories | 40 | Live |
+| Interest categories | 40 | A commitment |
 
-**Uncounted by rule:** Nyuchi products, Mzizi nodes and rungs, Bundu Foundation projects, live countries.
+**Uncounted by rule:** mini-apps (17 is the founding set), Nyuchi products, Mzizi nodes and rungs, Bundu Foundation projects, live countries.
 
 ---
 
 ## The Deep Structure
 
-**When the ecosystem needs stability** — it builds in **3**. Three pillars. Three modes. Three sources of truth. Three pools.
+**When the ecosystem needs stability** — it builds in **3**. Three tiers. Three modes. Three sources of truth. Three pools.
 
-**When the ecosystem touches the earth** — it builds in **4**. Four pillars. Four substrate components. Four tokens. Four categories of data ownership.
+**When the ecosystem touches the earth** — it builds in **4**. Four pillars. Four substrate components. Four tokens. Four sets of colours. Four categories of data ownership.
 
 **When the ecosystem makes ethical judgments** — it builds in **5**. Five questions, five pillars, five principles. Five protocol principles. Five revenue streams.
 
-**When the ecosystem makes binding commitments** — it builds in **7**. Seven covenants. Seven data layers. Seven contribution types. Seven vision stages. Seven minerals.
+**When the ecosystem makes binding commitments** — it builds in **7**. Seven covenants. Seven data layers. Seven contribution types. Seven vision stages. Seven colours in every set.
 
 **When the ecosystem organises its people** — it builds in **12**. Twelve manifesto sections. Twelve month pools.
 
-**When the ecosystem encompasses the full scope of digital life** — it builds in **17**. Seventeen mini-apps.
+**When the ecosystem encompasses the full scope of digital life** — it begins with **17**. Seventeen mini-apps at the founding.
 
 **When the ecosystem transforms** — it builds in **40**. Forty interest categories.
 
@@ -399,7 +436,7 @@ We did not build to the numbers. The numbers confirmed we built correctly. And w
 
 *Ndiri nekuti tiri.* I am because we are.
 
-This is the mathematical consciousness of the Bundu ecosystem. It is not the Manifesto, and it is not the Architecture. It is the reason the Manifesto has twelve sections and not eleven, the covenants number seven and not eight, the apps are seventeen and not sixteen, the layers are seven and not six — and the reason the enterprise layer has no number at all.
+This is the mathematical consciousness of the Bundu ecosystem. It is not the Manifesto, and it is not the Architecture. It is the reason the Manifesto has twelve sections and not eleven, the covenants number seven and not eight, the apps began at seventeen and not sixteen, the layers are seven and not six — and the reason the apps and the enterprise layer have no final number.
 
 *"Thou hast ordered all things in measure, and number, and weight."*
 
@@ -407,8 +444,8 @@ We have. We show our work. And we leave room for what is still coming.
 
 ---
 
-*The Bundu Order — Version 5.0.0*
-*October 2026*
+*The Bundu Order — Version 5.1.0*
+*December 2026*
 *Stewarded by the Bundu Foundation · Operated by Nyuchi Africa · Lived through Mukoko*
 
 **bundu.org** | **nyuchi.com** | **mukoko.com**
