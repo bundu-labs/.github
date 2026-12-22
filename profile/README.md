@@ -14,9 +14,8 @@ Bundu owns the IP. Nyuchi operates. Mukoko is the surface.
 
 The Bundu Foundation stewards the commons of the ecosystem. It owns the
 IP — the standards, the doctrine, the research, the Seven Minerals and
-the documentation system — and governs. It will be the sole issuer of
-all four tokens. It is a Zimbabwe company limited by guarantee;
-**incorporation is pending**.
+the documentation system — and governs. It is a Zimbabwe company limited
+by guarantee; **incorporation is pending**.
 
 The ecosystem stands on three tiers, each with its own canonical
 document:
