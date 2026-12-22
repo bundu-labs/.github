@@ -18,18 +18,20 @@ the documentation system — and governs. It will be the sole issuer of
 all four tokens. It is a Zimbabwe company limited by guarantee;
 **incorporation is pending**.
 
-The ecosystem stands on three pillars, each with its own canonical
+The ecosystem stands on three tiers, each with its own canonical
 document:
 
-| Pillar               | Role                                                                   | Canonical document                                                                                              |
-| -------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| **Bundu Foundation** | Owns the IP and governs the commons.                                   | [The Bundu Order](./canonical/BUNDU_ORDER.md)                                                                   |
-| **Nyuchi Africa**    | Operates everything that runs, and builds the Nyuchi products.         | [The Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md) |
-| **Mukoko**           | The consumer surface, and the first tenant of Nyuchi's infrastructure. | [The Mukoko Manifesto](https://github.com/mukoko-dev/.github/blob/main/profile/canonical/MUKOKO_MANIFESTO.md)   |
+| Tier                 | Role                                                                                        | Canonical document                                                                                              |
+| -------------------- | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **Bundu Foundation** | Owns the IP and governs the commons.                                                        | [The Bundu Order](./canonical/BUNDU_ORDER.md)                                                                   |
+| **Nyuchi Africa**    | Operates everything that runs, and builds the Nyuchi products.                              | [The Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md) |
+| **The products**     | Serve people. Mukoko, the consumer surface, is the first tenant of Nyuchi's infrastructure. | [The Mukoko Manifesto](https://github.com/mukoko-dev/.github/blob/main/profile/canonical/MUKOKO_MANIFESTO.md)   |
 
-[The Bundu Order v5.0.0](./canonical/BUNDU_ORDER.md) is the
-mathematical architecture of the ecosystem and holds the Locked Count
-Register. Where documents disagree on anything technical,
+[The Bundu Order](./canonical/BUNDU_ORDER.md) is the mathematical
+architecture of the ecosystem and holds the Locked Count Register. It is
+published as a standard at
+[standards.bundu.org/bundu-order](https://standards.bundu.org/bundu-order/).
+Where documents disagree on anything technical,
 [the Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md)
 wins.
 
