@@ -12,8 +12,10 @@ ecosystem and governs it.
 | [The Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md) | Nyuchi Africa    | The canonical technical architecture. Wins over every other document.         |
 | [The Mukoko Manifesto](https://github.com/mukoko-dev/.github/blob/main/profile/canonical/MUKOKO_MANIFESTO.md)   | Mukoko           | The platform philosophy and the Seven Covenants.                              |
 
-All three are version 5.0.0 (October 2026) and are changed only by the
-Founder. The counts in the Bundu Order's Locked Count Register change
+Each document states its own version, and all three are changed only by
+the Founder. The published standard for the Bundu Order is at
+[standards.bundu.org/bundu-order](https://standards.bundu.org/bundu-order/).
+The counts in the Bundu Order's Locked Count Register change
 only when he initiates the revision.
 
 ## Operating governance
