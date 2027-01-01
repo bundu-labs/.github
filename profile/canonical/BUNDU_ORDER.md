@@ -25,6 +25,8 @@ Owner decision, 22 December 2026: "Mini-apps can grow." The counts now follow th
 | 6 | Forty is stated as a commitment, not as a measured total. |
 | 7 | The rule for sizes on a screen is in the Bundu Order standard at standards.bundu.org/bundu-order/. |
 
+**Wording, 1 January 2027.** Owner decision: the four tokens stay as a proposed future project. This stands beside the decision of 20 November 2026 below. The token design (Structure 7) is unchanged. Until the Bundu Foundation is registered, it governs and controls the intellectual property. No count, structure or pattern changes, so the version stays 5.1.0.
+
 ## v5.0.2 (20 November 2026)
 
 Owner decision, 20 November 2026: the four tokens are a proposed Mukoko project, not on the roadmap. The token design (Structure 7) is kept as that proposal, and the Bundu Foundation is no longer named as its issuer. The counts in the Locked Count Register are unchanged.
@@ -109,7 +111,7 @@ The seven numbers are for counts and what they mean. The sizes drawn on a screen
 
 The ecosystem stands on three tiers.
 
-**The Bundu Foundation governs.** It owns the IP — the standards, the doctrine, the research, the colour system, the documentation system — and governs the commons.
+**The Bundu Foundation governs.** It governs and controls the IP — the standards, the doctrine, the research, the colour system, the documentation system — and governs the commons.
 
 **Nyuchi Africa operates.** It runs identity, the API gateway, the databases, the pipelines, the edge and the Console, and it builds the products. It is not a subsidiary of the Foundation.
 
@@ -165,7 +167,7 @@ Beneath the mini-apps, four components form the ground everything stands on.
 
 **Mukoko Home** — the ambient surface the Twin expresses itself through. It follows the Twin.
 
-**The MUKOKO Token** — the economic protocol, four tokens: a proposed Mukoko project, not on the roadmap (see Structure 7).
+**The MUKOKO Token** — the economic protocol, four tokens: a proposed future project (see Structure 7).
 
 **The Ubuntu Layer** — the community conscience. Contribution scoring, badges, missions, governance. Its doctrine — the Five Pillars and Five Principles — is already live as canonical data.
 
@@ -214,7 +216,7 @@ The technologies inside four layers changed in v5. The covenants did not move by
 
 ### 7 — The Token: Four Tokens, Three Pools
 
-The token layer is four tokens: a proposed Mukoko project, not on the roadmap. No issuer is set.
+The token layer is four tokens. The MUKOKO tokens are a proposed future project. None has been issued, none is on sale, and no chain or issuer has been chosen.
 
 | Token | Role |
 |---|---|
