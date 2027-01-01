@@ -60,8 +60,10 @@ Bundu Foundation projects that have their own organisations:
 
 [Cell](https://github.com/siafuDB/cell) is the sovereign, portable, entity-centric data architecture; [GSP](https://github.com/siafuDB/siafudb-gsp) is its companion distributed synchronisation research. Honeycomb is the distributed data network, in planning.
 
-Harare Metro and Bundu Education are designed. Nyuchi Gov Tech is
-governed by the Foundation and operated by Nyuchi.
+Harare Metro has two parts: Ndiri pano, its directions app, is a research
+preview, and its public transport routing is in planning. Bundu Education
+is a programme. Nyuchi Gov Tech is in planning, governed by the
+Foundation and operated by Nyuchi.
 
 ## Where else we live
 

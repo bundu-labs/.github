@@ -25,7 +25,7 @@ Owner decision, 22 December 2026: "Mini-apps can grow." The counts now follow th
 | 6 | Forty is stated as a commitment, not as a measured total. |
 | 7 | The rule for sizes on a screen is in the Bundu Order standard at standards.bundu.org/bundu-order/. |
 
-**Wording, 1 January 2027.** Owner decision: the four tokens stay as a proposed future project. This stands beside the decision of 20 November 2026 below. The token design (Structure 7) is unchanged. Until the Bundu Foundation is registered, it governs and controls the intellectual property. No count, structure or pattern changes, so the version stays 5.1.0.
+**Wording, 1 January 2027.** Owner decision: the four tokens stay as a proposed future project. This stands beside the decision of 20 November 2026 below. The token design (Structure 7) is unchanged. Until the Bundu Foundation is registered, it governs and controls the intellectual property. Mini-apps and the Honeycomb Pod now carry the ecosystem's four status labels: Production, Beta, Research preview and In planning. No count, structure or pattern changes, so the version stays 5.1.0.
 
 ## v5.0.2 (20 November 2026)
 
@@ -141,7 +141,7 @@ Each operates in three modes simultaneously — **Musha** (home, the foreground 
 
 Seventeen because seventeen was the first complete net: the first set that covered every part of daily digital life. **The founding is sealed, and the growth is not.** An eighteenth mini-app does not break the net. It has to be built the way the first seventeen are.
 
-**Status does not change the founding set.** In October 2026 some of the seventeen are live (Mukoko Events, Mukoko News, Weather, Places as Mukoko Kweli, Mukoko ID as Mukoko Account), some are building, and some are designed. A designed mini-app still holds its place in the net. The net is complete even while it is still being woven.
+**Status does not change the founding set.** In January 2027 five of the seventeen are in Production (Mukoko Events, Mukoko News, Weather, Places as Mukoko Kweli, Mukoko ID as Mukoko Account), three are in Beta (Circles, BushTrade, Mukoko Lingo), and nine are In planning. A mini-app in planning still holds its place in the net. The net is complete even while it is still being woven.
 
 ---
 
@@ -153,7 +153,7 @@ The ecosystem has three sources of truth: two platform, one personal.
 |---|---|---|
 | Platform relational | Supabase / PostgreSQL 17 | Live |
 | Platform non-relational | MongoDB Atlas | Live |
-| Personal sovereign | Honeycomb Pod | Goal |
+| Personal sovereign | Honeycomb Pod | In planning |
 
 Everything else derives from, caches from, or syncs between these three. The technologies changed between v4 and v5. The number did not, because the number was never about technology. It was about the shape of trust: the platform holds what the platform must, and the person holds what is theirs.
 
@@ -200,7 +200,7 @@ Seven layers. Each serves a distinct stakeholder with a distinct covenant. Three
 
 | Layer | Technology (v5) | Covenant | Stakeholder | Status |
 |---|---|---|---|---|
-| 1. Pod | Honeycomb Pod | "Your data is yours." | The individual | Goal |
+| 1. Pod | Honeycomb Pod | "Your data is yours." | The individual | In planning |
 | 2. Relational | Supabase / PostgreSQL 17 | "The platform is structured and trustworthy." | The platform | Live |
 | 3. Document | MongoDB Atlas | "All content has a home." | The creator and the community | Live |
 | 4. Orchestration | NATS + Redpanda + Maestro + SiafuDB Graph Sync | "Everything flows where it is needed." | The connected ecosystem | Designed |
