@@ -4,7 +4,7 @@
 
 The enterprise of the [Bundu Foundation](https://www.bundu.org).
 
-Bundu owns the IP. Nyuchi operates. Mukoko is the surface.
+Bundu governs. Nyuchi operates. Mukoko is the surface.
 
 </div>
 
@@ -12,17 +12,17 @@ Bundu owns the IP. Nyuchi operates. Mukoko is the surface.
 
 ## The Bundu Foundation
 
-The Bundu Foundation stewards the commons of the ecosystem. It owns the
-IP — the standards, the doctrine, the research, the Seven Minerals and
-the documentation system — and governs. It is a Zimbabwe company limited
-by guarantee; **incorporation is pending**.
+The Bundu Foundation stewards the commons of the ecosystem. It governs
+and controls the IP: the standards, the doctrine, the research, the
+Seven Minerals and the documentation system. It is a Zimbabwe company
+limited by guarantee; **incorporation is pending**.
 
 The ecosystem stands on three tiers, each with its own canonical
 document:
 
 | Tier                 | Role                                                                                        | Canonical document                                                                                              |
 | -------------------- | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| **Bundu Foundation** | Owns the IP and governs the commons.                                                        | [The Bundu Order](./canonical/BUNDU_ORDER.md)                                                                   |
+| **Bundu Foundation** | Governs the commons, and its IP.                                                            | [The Bundu Order](./canonical/BUNDU_ORDER.md)                                                                   |
 | **Nyuchi Africa**    | Operates everything that runs, and builds the Nyuchi products.                              | [The Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md) |
 | **The products**     | Serve people. Mukoko, the consumer surface, is the first tenant of Nyuchi's infrastructure. | [The Mukoko Manifesto](https://github.com/mukoko-dev/.github/blob/main/profile/canonical/MUKOKO_MANIFESTO.md)   |
 
@@ -30,9 +30,11 @@ document:
 architecture of the ecosystem and holds the Locked Count Register. It is
 published as a standard at
 [standards.bundu.org/bundu-order](https://standards.bundu.org/bundu-order/).
-Where documents disagree on anything technical,
-[the Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md)
-wins.
+Each subject has one owner. Names, owners and status:
+[the ecosystem record](https://standards.bundu.org/ecosystem.jsonld).
+Counts: the Order. Technical design:
+[the Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md).
+Design and Ubuntu doctrine: [Mzizi](https://docs.mzizi.dev).
 
 ## The enterprise
 
@@ -44,7 +46,7 @@ open-source defaults and these repositories:
   [travel-info.co.zw](https://travel-info.co.zw). CC BY 4.0.
 - `bundu-docs` — Bundu documentation (internal visibility).
 
-### Building for a world beyond Web3
+### Building infrastructure where your data stays yours
 
 Our distributed infrastructure research advances sovereign, local-first data, post-quantum cryptographic protection and generational knowledge, grounded in Ubuntu. Cell, SiafuDB, GSP, Honeycomb and OpenNTL contribute distinct capabilities. These are research and engineering objectives, not blanket claims of deployed security.
 
@@ -56,7 +58,7 @@ Bundu Foundation projects that have their own organisations:
 | [`siafuDB`](https://github.com/siafuDB)     | **SiafuDB**, the embedded graph database for device, edge and post-quantum distributed networks. Apache 2.0. |
 | [`openNTL`](https://github.com/openNTL)     | **NTL**, the Neural Transfer Layer: signal-based transfer replacing request-response. Apache 2.0.            |
 
-[Cell](https://github.com/siafuDB/cell) is the sovereign, portable, entity-centric data architecture; [GSP](https://github.com/siafuDB/siafudb-gsp) is its companion distributed synchronisation research. Honeycomb is the distributed data network under development.
+[Cell](https://github.com/siafuDB/cell) is the sovereign, portable, entity-centric data architecture; [GSP](https://github.com/siafuDB/siafudb-gsp) is its companion distributed synchronisation research. Honeycomb is the distributed data network, in planning.
 
 Harare Metro and Bundu Education are designed. Nyuchi Gov Tech is
 governed by the Foundation and operated by Nyuchi.
